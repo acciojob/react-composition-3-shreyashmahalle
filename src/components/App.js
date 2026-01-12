@@ -1,13 +1,26 @@
-
 import React from "react";
-import './../styles/App.css';
+import Tooltip from "./Tooltip";
 
-const App = () => {
+function App() {
   return (
-    <div>
-        {/* Do not remove the main div */}
+    <div style={{ padding: "50px" }}>
+      <Tooltip text="This is a tooltip for heading">
+        <h2>Hover over this heading</h2>
+      </Tooltip>
+
+      <br />
+
+      <Tooltip text="This is a tooltip for paragraph">
+        <p>Hover over this paragraph</p>
+      </Tooltip>
+
+      <br />
+
+      <Tooltip text="This is a tooltip for button">
+        <button>Hover me</button>
+      </Tooltip>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

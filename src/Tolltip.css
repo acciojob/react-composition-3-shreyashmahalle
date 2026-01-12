@@ -1,0 +1,25 @@
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltiptext {
+  visibility: visible;
+  width: max-content;
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 4px;
+
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  opacity: 0.9;
+  font-size: 12px;
+  white-space: nowrap;
+}
